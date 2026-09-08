@@ -3,7 +3,7 @@
 - [Назначение](https://github.com/ASZykov/1c-mtp/wiki/Назначение)
 - [Установка](https://github.com/ASZykov/1c-mtp/wiki/Установка) 
 #### 2. Коротко о главном
-- [Быстрый старт](https://github.com/ASZykov/1c-mtp/wiki/Быстрый-старт)
+- [Основные объекты](https://github.com/ASZykov/1c-mtp/wiki/Основные-объекты)
 - [Как это работает](https://github.com/ASZykov/1c-mtp/wiki/Как-это-работает)
 #### 3. Способы обработки
 - Обработчик пакета данных
