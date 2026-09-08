@@ -1,9 +1,9 @@
 ## Оглавление:
 #### 1. Общие сведения
-- [Назначение](https://github.com/ASZykov/1c-mtp/wiki/Многопоточный-конвейер-‐-Назначение)
+- [Назначение](https://github.com/ASZykov/1c-mtp/wiki/Назначение)
 - [Установка](https://github.com/ASZykov/1c-mtp/wiki/Установка) 
 #### 2. Коротко о главном
-- [Быстрый старт](https://github.com/ASZykov/1c-mtp/wiki/Многопоточный-конвейер-‐-Быстрый-старт)
+- [Быстрый старт](https://github.com/ASZykov/1c-mtp/wiki/Быстрый-старт)
 - [Как это работает](https://github.com/ASZykov/1c-mtp/wiki/Как-это-работает)
 #### 3. Способы обработки
 - Обработчик пакета данных
