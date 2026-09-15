@@ -1,8 +1,4 @@
-
 ***
-
-<div align="center" style="color: #6a737d">
-    <p>
-        <a href="#top">К началу ↑</a>
-    </p>
+<div align="center">
+      <a href="#top">В начало ↑</a>
 </div>
