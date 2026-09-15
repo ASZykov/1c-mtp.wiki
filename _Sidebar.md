@@ -1,4 +1,3 @@
-**Оглавление:**
 #### 1. Общие сведения
 - [Назначение](https://github.com/ASZykov/1c-mtp/wiki/Назначение)
 - [Установка](https://github.com/ASZykov/1c-mtp/wiki/Установка) 
