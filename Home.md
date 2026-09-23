@@ -4,6 +4,8 @@
 
 Конфигурация имеет открытый код и свободно распространяется по лицензии MIT. Подробности смотрите в файле [LICENSE](https://github.com/ASZykov/1c-mtp/blob/master/LICENSE). Авторские права (c) Зыков Александр Сергеевич 2026
 
+- [Инструкция](https://github.com/ASZykov/1c-mtp/wiki/_Sidebar)
+
 <p align="center">
     <a href="https://github.com/ASZykov/1c-mtp/releases"><strong>Скачать актуальный дистрибутив</strong></a>
 </p>
