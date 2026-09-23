@@ -1,6 +1,6 @@
 #### 1. Назначение
 - [Многопоточная и асинхронная обработка](https://github.com/ASZykov/1c-mtp/wiki/Многопоточная-и-асинхронная-обработка)
-- [Внутренние очереди](https://github.com/ASZykov/1c-mtp/wiki/Внутренние-очереди)
+- [Внутренние очереди в 1С](https://github.com/ASZykov/1c-mtp/wiki/Внутренние-очереди-в-1С)
 #### 2. Коротко о главном
 - [Установка](https://github.com/ASZykov/1c-mtp/wiki/Установка) 
 - [Основные объекты](https://github.com/ASZykov/1c-mtp/wiki/Основные-объекты)
