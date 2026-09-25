@@ -9,6 +9,7 @@
 - [Основные настройки](https://github.com/ASZykov/1c-mtp/wiki/Основные-настройки)
 - [Обработчик пакета данных](https://github.com/ASZykov/1c-mtp/wiki/Обработчик-пакета-данных)
 - [Повторная обработка пакетов](https://github.com/ASZykov/1c-mtp/wiki/Повторная-обработка-пакетов)
+- [Важное про обработчик пакета](https://github.com/ASZykov/1c-mtp/wiki/Важное-про-обработчик-пакета)
 #### 4. Пакеты данных
 - [Создание пакетов в коде](https://github.com/ASZykov/1c-mtp/wiki/Создание-пакетов-в-коде)
 - [Интерфейс пакетов данных](https://github.com/ASZykov/1c-mtp/wiki/Интерфейс-пакетов-данных)
