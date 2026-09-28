@@ -18,6 +18,6 @@
 #### 5. Под капотом
 - [Логирование ФЗ](https://github.com/ASZykov/1c-mtp/wiki/Логирование-ФЗ)
 - [Контроль обработки пакетов](https://github.com/ASZykov/1c-mtp/wiki/Контроль-обработки-пакетов)
-- [Обслуживание системы](https://github.com/ASZykov/1c-mtp/wiki/Обслуживание-системы)
+- [Сборщик мусора](https://github.com/ASZykov/1c-mtp/wiki/Сборщик-мусора)
 #### 6. Константы
 
