@@ -85,7 +85,7 @@ MTP используется в высоконагруженных систем�
 
 [Инструкция по установке →](https://github.com/ASZykov/1c-mtp/wiki/Установка)
 
-## Статьи о МTP
+## Статьи о MTP
 
 <a href="https://infostart.ru/">
   <img src="https://infostart.ru/bitrix/templates/sandbox_empty/assets/tpl/abo/img/logo.svg" alt="Инфостарт" width="180">
